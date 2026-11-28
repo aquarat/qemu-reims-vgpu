@@ -117,13 +117,16 @@ aquarat/apple-macos-arm64-vm-guest.
 
 ## Contributing
 
-Contributions to this fork are welcome: bug reports, results from other
-machines, and pull requests, including work done with AI coding assistants or
-agents. Please review and test what you submit, say in the pull request what
-you tested it on, and mention the AI tool if you used one. The top-level
-`AGENTS.md` and `docs/devel/code-provenance.rst` are upstream QEMU's: they
-govern contributions to QEMU, which does not accept AI-generated code. Nothing
-from this fork is submitted there.
+This fork is maintained first of all for its maintainer's own machines and
+published as open source so that anyone, upstream projects included, can use
+or adopt the changes under their licences. Contributions are welcome: bug
+reports, results from other machines, and pull requests, including work done
+with AI coding assistants or agents. Please review and test what you submit,
+say in the pull request what you tested it on, and mention the AI tool if you
+used one. [AGENTS.md](AGENTS.md) is this fork's guide for agents and people.
+QEMU itself does not accept AI-generated code
+(`docs/devel/code-provenance.rst`), and nothing from this fork is submitted
+there.
 
 Asahi Linux does not accept generative-AI material in contributions, because
 of its clean-room reverse-engineering requirements
@@ -139,6 +142,10 @@ git fetch upstream master && git fetch steelbrain host-reims-vgpu-vmapple
 git merge steelbrain/host-reims-vgpu-vmapple
 git merge upstream/master
 ```
+
+Keep this fork's `AGENTS.md` (`git checkout --ours AGENTS.md` on a conflict),
+and do not take back `.github/workflows/lockdown.yml`: upstream's mirror
+workflow closes every pull request opened on GitHub.
 
 steelbrain's branch carries the in-process Reims shims this fork removed; if a
 merge brings any back (`hw/display/reims-vgpu-*`, the cargo glue in
