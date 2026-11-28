@@ -115,6 +115,21 @@ in-KVM emulation of MMIO loads/stores without a syndrome (`patches/` in the
 experiment repository below). Usage, tests and the technical notes are in
 aquarat/apple-macos-arm64-vm-guest.
 
+## Contributing
+
+Contributions to this fork are welcome: bug reports, results from other
+machines, and pull requests, including work done with AI coding assistants or
+agents. Please review and test what you submit, say in the pull request what
+you tested it on, and mention the AI tool if you used one. The top-level
+`AGENTS.md` and `docs/devel/code-provenance.rst` are upstream QEMU's: they
+govern contributions to QEMU, which does not accept AI-generated code. Nothing
+from this fork is submitted there.
+
+Asahi Linux does not accept generative-AI material in contributions, because
+of its clean-room reverse-engineering requirements
+([policy](https://asahilinux.org/llm-policy/)). If you contribute to Asahi,
+read that policy before you read the code here.
+
 ## Taking upstream changes
 
 ```sh
